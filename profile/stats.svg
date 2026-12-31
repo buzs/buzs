@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Gabriel Henrique's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 8, Total Commits  (last year) : 5810, Total PRs: 1354, Total Issues: 767, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 8, Total Commits  (last year) : 5823, Total PRs: 1360, Total Issues: 767, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 87.67915597306043;
+        stroke-dashoffset: 87.6791557880284;
       }
     }
   
